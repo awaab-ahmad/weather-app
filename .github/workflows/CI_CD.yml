@@ -2,6 +2,8 @@ name: Weather App CI CD
 
 on: 
   push:
+    tags: 
+      - 'v*'
   pull_request:
 
 jobs:
@@ -33,4 +35,11 @@ jobs:
       - run: flutter pub get
       - uses: actions/upload-artifact@v4
         with:
+          name: Clima Releases
           path: build/app/outputs/flutter-apk
+
+
+
+
+
+  
